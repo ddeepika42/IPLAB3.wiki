@@ -1,3 +1,5 @@
+# HTTP GET AND RESPONSR MESSAGE(FILE-1)
+
 # 1.1 Is your browser running HTTP version 1.0 or 1.1? What version of HTTP is the server running?
  Browser running HTTP version : 1.1
  Server running HTTP version :1.1
@@ -27,7 +29,7 @@
 # 1.7. By inspecting the raw data in the packetcontent window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
  No, all the headers can be found in the raw data
 
-## HTTP GET AND RESPONSE MESSAGES(FILE-2)
+# HTTP GET AND RESPONSE MESSAGES(FILE-2)
 # 2.8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET? 
  If-Modified-Since in first GET req: NO
 
@@ -47,7 +49,7 @@ It indicates that the html/text response body delivered and displayed.
  It also indicates that the request last made from client can use its original cache copy without downloading it.
  ![2 11](https://github.com/ddeepika42/IPLAB3/assets/59677495/48a9be6e-22c8-4861-91bb-489aaa2f1632)
 
-## HTTP GET AND RESPONSE MESSAGES(FILE-3)
+# HTTP GET AND RESPONSE MESSAGES(FILE-3)
  # 12. HTTP GET REQUESTS THE BROWSER SENT 
 
 -Sent request :3
