@@ -28,18 +28,18 @@
  No, all the headers can be found in the raw data
 
 ## HTTP GET AND RESPONSE MESSAGES(FILE-2)
-# 8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET? 
+# 2.8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET? 
  If-Modified-Since in first GET req: NO
 
-# 9. Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+# 2.9. Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
  Yes, Type - text/html; charset=iso-7789-1\r\n
 It indicates that the html/text response body delivered and displayed.
 
-# 10.Second HTTP GET request from your browser to the server. 
+# 2.10.Second HTTP GET request from your browser to the server. 
   If-Modified-Since : Mon, 05 Aug 2023 05:59:01 GMT\r\n
 ![2 1](https://github.com/ddeepika42/IPLAB3/assets/59677495/525e48e2-14e0-44fb-aab4-fc6d530bb398)
 
-# 11. HTTP status code and phrase returned
+# 2.11. HTTP status code and phrase returned
  Status Code: 304
  Status Code Description : Not Modified 
  HTTP/1.1 Response Phrase : Not Modified
@@ -47,6 +47,30 @@ It indicates that the html/text response body delivered and displayed.
  It also indicates that the request last made from client can use its original cache copy without downloading it.
  ![2 11](https://github.com/ddeepika42/IPLAB3/assets/59677495/48a9be6e-22c8-4861-91bb-489aaa2f1632)
 
-# 
+## HTTP GET AND RESPONSE MESSAGES(FILE-3)
+ # 12. HTTP GET REQUESTS THE BROWSER SENT 
 
+-Sent request :3
+-Packet Number:103
+
+# 13. STATUS CODE AND PHRASE FOR REQUEST
+
+-Packet Number:175
+-Status Code:200 
+-Status Code Description:OK
+-Response Phrase:OK
+
+![3 13](https://github.com/ddeepika42/IPLAB3/assets/59677495/9423d45a-bd20-4fe2-8094-3c5762c03bca)
+
+# 14. STATUS CODE AND PHRASE FOR RESPONSE
+-Status Code:404
+-Status Code Description :NOT FOUND
+-Response Phrase: NOT FOUND
+
+![3 14](https://github.com/ddeepika42/IPLAB3/assets/59677495/d564e1df-a6ad-4204-ade3-e46ce533600f)
+
+# 15. Data containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+-TCP Segments:5
+
+## 
 
