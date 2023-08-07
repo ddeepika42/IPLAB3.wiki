@@ -72,5 +72,14 @@ It indicates that the html/text response body delivered and displayed.
 # 15. Data containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
 -TCP Segments:5
 
-## 
+# HTTP GET AND RESPONSE MESSAGES(FILE-4)
+# 16. Status Code and Phrase for Servers Response at initial HTTP GET
+
+-Status Code: 200
+-Status Code Description:OK
+Response Phrase:OK
+![4 16](https://github.com/ddeepika42/IPLAB3/assets/59677495/e55ad65d-25a4-48df-9b0d-5161c627cfc6)
+
+# 17. New Field include the HTTP GET message
+-Authorization : Basic ZW1MjMWNTpYMkF3N3VZuG==\r\n
 
